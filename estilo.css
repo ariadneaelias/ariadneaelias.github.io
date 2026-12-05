@@ -14,3 +14,5 @@ h2{font-size:1.15rem;font-weight:600;margin:0 0 8px}
 .temas{padding-left:20px;margin:0}
 a{color:#9A6B1F}
 footer{text-align:center;color:var(--cinza);font-size:.85rem;margin-top:32px}
+.marcas{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0;list-style:none}
+.marcas li{padding:6px 14px;border:1px solid var(--borda);border-radius:999px;background:var(--fundo);font-weight:600;font-size:.95rem}
