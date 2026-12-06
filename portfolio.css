@@ -38,8 +38,8 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 .flutua{position:absolute;background:var(--branco);border:1px solid var(--borda);border-radius:16px;padding:12px 18px;box-shadow:0 14px 30px rgba(43,38,34,.12);display:flex;align-items:center;gap:12px;line-height:1.2}
 .flutua strong{font-size:2rem;color:var(--mel-esc)}
 .flutua span{font-size:.85rem;color:#5b544d}
-.f1{left:-40px;bottom:70px}
-.f2{right:-30px;top:40px}
+.f1{right:-34px;bottom:56px}
+.f2{left:-44px;top:96px}
 
 /* faixa de temas */
 .faixa{background:var(--escuro);color:var(--creme);overflow:hidden;padding:18px 0}
@@ -93,8 +93,8 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
   .acoes,.redes{justify-content:center}
   .hero-foto{order:-1}
   .arco{width:min(300px,72vw)}
-  .f1{left:-18px;bottom:30px}
-  .f2{right:-18px;top:20px}
+  .f1{right:-14px;bottom:24px}
+  .f2{left:-14px;top:60px}
   .flutua{padding:8px 12px}
   .flutua strong{font-size:1.5rem}
   .secao{padding:72px 20px}
@@ -109,3 +109,33 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 }
 @media (prefers-reduced-motion:reduce){.faixa-in{animation:none}}
 .rodape p{margin:0}.cta{padding-bottom:80px}.rodape{padding-top:0}
+
+.logos li.com-legenda{flex-direction:column;gap:8px}
+.logos li.com-legenda img{max-height:44px}
+.logos small{font-size:.75rem;color:var(--cinza);letter-spacing:.04em}
+/* números */
+.numeros{background:var(--escuro);color:var(--creme);padding:96px 24px;text-align:center}
+.numeros-in{max-width:1072px;margin:0 auto}
+.numeros .selo{color:var(--mel)}
+.numeros h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;margin-bottom:48px}
+.numeros em{color:var(--mel)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.nums div{border:1px solid rgba(217,168,91,.35);border-radius:20px;padding:32px 20px;background:rgba(255,255,255,.03)}
+.nums strong{display:block;font-size:clamp(2.4rem,4.5vw,3.4rem);line-height:1;color:var(--mel);margin-bottom:12px;font-weight:600}
+.nums span{color:#d8cfbf;font-size:.95rem}
+.publico{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.publico div{border:1px solid rgba(248,242,228,.2);border-radius:999px;padding:10px 20px;color:#d8cfbf}
+.publico b{color:var(--creme)}
+.fonte{color:#8a8076;font-size:.8rem;margin:28px 0 0}
+/* história */
+.historia-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;text-align:left}
+.historia-texto p{font-size:1.1rem;color:#5b544d;margin:0 0 16px}
+@media (max-width:860px){
+  .nums{grid-template-columns:1fr 1fr;gap:12px}
+  .nums div{padding:24px 14px}
+  .historia-in{grid-template-columns:1fr;gap:16px}
+}
+.logos{display:flex;flex-wrap:wrap;justify-content:center}
+.logos li{flex:0 0 calc(25% - 14px)}
+.logos img.alto{max-height:84px}
+@media (max-width:860px){.logos li{flex-basis:calc(50% - 6px)}.logos img.alto{max-height:64px}}
