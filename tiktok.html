@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autorização do TikTok · Ariadne Report</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <h1>Autorização do TikTok</h1>
+  <p class="sub">Ariadne Report · app interno, somente leitura</p>
+
+  <section class="painel" id="ok" hidden>
+    <h2>Autorizado ✓</h2>
+    <p>Copie o código abaixo e cole no script do operador (<code>autorizar_tiktok</code>). Ele vale por poucos minutos e só funciona uma vez. Esta página não guarda nem envia nada.</p>
+    <p><input id="codigo" readonly style="width:100%;font-size:16px;padding:8px"></p>
+    <p><button id="copiar" type="button">Copiar código</button></p>
+  </section>
+
+  <section class="painel" id="erro" hidden>
+    <h2>Não autorizado</h2>
+    <p id="msg">A autorização foi cancelada ou não veio o código. Tente de novo pelo link do operador.</p>
+  </section>
+
+  <section class="painel" id="vazio">
+    <h2>O que é esta página</h2>
+    <p>É o endereço de retorno do login do TikTok no Ariadne Report. Ver a <a href="privacidade.html">Política de Privacidade</a> e os <a href="termos.html">Termos de uso</a>.</p>
+  </section>
+
+  <footer><p><a href="index.html">Voltar</a></p></footer>
+</main>
+<script>
+  // Só lê o endereço desta página e mostra o código na tela: nada é enviado a lugar nenhum.
+  var q = new URLSearchParams(location.search);
+  if (q.get("code")) {
+    document.getElementById("vazio").hidden = true;
+    document.getElementById("ok").hidden = false;
+    document.getElementById("codigo").value = q.get("code");
+    document.getElementById("copiar").onclick = function () {
+      var c = document.getElementById("codigo"); c.select(); navigator.clipboard.writeText(c.value);
+      this.textContent = "Copiado";
+    };
+    history.replaceState(null, "", location.pathname);
+  } else if (q.get("error")) {
+    document.getElementById("vazio").hidden = true;
+    document.getElementById("erro").hidden = false;
+  }
+</script>
+</body>
+</html>
