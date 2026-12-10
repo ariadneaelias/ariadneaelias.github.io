@@ -139,3 +139,22 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 .logos li{flex:0 0 calc(25% - 14px)}
 .logos img.alto{max-height:84px}
 @media (max-width:860px){.logos li{flex-basis:calc(50% - 6px)}.logos img.alto{max-height:64px}}
+
+/* tema escuro: segue o aparelho até a pessoa escolher no botão da navegação */
+:root{--texto2:#5b544d;--nav:rgba(248,242,228,.88);--logo:#FFFFFF}
+html[data-tema="escuro"]{color-scheme:dark;--creme:#1A1714;--creme2:#2E2721;--branco:#24201C;--borda:#3A332C;--texto:#F1E8D4;--texto2:#C2B8AB;--cinza:#A39A8F;--mel-esc:#E2B56C;--escuro:#0F0D0B;--nav:rgba(26,23,20,.88);--logo:#FFFFFF}
+.nav{background:var(--nav)}
+.lead,.flutua span,.cards4 p,.passos p,.historia-texto p{color:var(--texto2)}
+.logos li{background:var(--logo)}
+html[data-tema="escuro"] .botao:not(.vazado){background:var(--mel);color:var(--escuro)!important}
+html[data-tema="escuro"] .botao.vazado{color:var(--texto)!important;border-color:var(--texto)}
+html[data-tema="escuro"] .passos li::before{background:var(--mel);color:var(--escuro)}
+html[data-tema="escuro"] .arco{box-shadow:0 0 0 2px var(--mel),0 30px 60px rgba(0,0,0,.45)}
+html[data-tema="escuro"] .flutua{box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.tema{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--borda);background:var(--branco);color:var(--texto);cursor:pointer;padding:0;transition:border-color .2s}
+.tema:hover{border-color:var(--mel)}
+.tema svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.tema .lua{display:none}
+html[data-tema="escuro"] .tema .sol{display:none}
+html[data-tema="escuro"] .tema .lua{display:block}
+body,.nav,.secao.clara,.logos li,.cards4 article,.redes a{transition:background-color .3s,color .3s,border-color .3s}
