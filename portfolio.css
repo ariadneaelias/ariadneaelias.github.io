@@ -42,7 +42,7 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 .f2{left:-44px;top:96px}
 
 /* faixa de temas */
-.faixa{background:var(--escuro);color:var(--creme);overflow:hidden;padding:18px 0}
+.faixa{background:var(--escuro);color:var(--claro);overflow:hidden;padding:18px 0}
 .faixa-in{display:flex;gap:28px;width:max-content;animation:rola 30s linear infinite;font-size:1.1rem;white-space:nowrap}
 .faixa i{color:var(--mel);font-style:normal}
 @keyframes rola{to{transform:translateX(-50%)}}
@@ -72,13 +72,13 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 /* passos */
 .passos{list-style:none;counter-reset:p;padding:0;margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:left}
 .passos li{counter-increment:p;position:relative;padding-top:56px}
-.passos li::before{content:counter(p);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--escuro);color:var(--creme);display:flex;align-items:center;justify-content:center;font-weight:600}
+.passos li::before{content:counter(p);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--escuro);color:var(--claro);display:flex;align-items:center;justify-content:center;font-weight:600}
 .passos li:not(:last-child)::after{content:"";position:absolute;top:20px;left:52px;right:-8px;height:1px;background:var(--mel)}
 .passos h3{font-size:1.1rem;margin-bottom:6px}
 .passos p{margin:0;color:#5b544d;font-size:.95rem}
 
 /* chamada final */
-.cta{background:var(--escuro);color:var(--creme);text-align:center;padding:110px 24px}
+.cta{background:var(--escuro);color:var(--claro);text-align:center;padding:110px 24px}
 .cta h2{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;margin-bottom:16px}
 .cta em{color:var(--mel)}
 .cta p{color:#c9bfae;font-size:1.1rem;margin:0 0 36px}
@@ -114,7 +114,7 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 .logos li.com-legenda img{max-height:44px}
 .logos small{font-size:.75rem;color:var(--cinza);letter-spacing:.04em}
 /* números */
-.numeros{background:var(--escuro);color:var(--creme);padding:96px 24px;text-align:center}
+.numeros{background:var(--escuro);color:var(--claro);padding:96px 24px;text-align:center}
 .numeros-in{max-width:1072px;margin:0 auto}
 .numeros .selo{color:var(--mel)}
 .numeros h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;margin-bottom:48px}
@@ -125,7 +125,7 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 .nums span{color:#d8cfbf;font-size:.95rem}
 .publico{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
 .publico div{border:1px solid rgba(248,242,228,.2);border-radius:999px;padding:10px 20px;color:#d8cfbf}
-.publico b{color:var(--creme)}
+.publico b{color:var(--claro)}
 .fonte{color:#8a8076;font-size:.8rem;margin:28px 0 0}
 /* história */
 .historia-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;text-align:left}
@@ -141,7 +141,7 @@ em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400
 @media (max-width:860px){.logos li{flex-basis:calc(50% - 6px)}.logos img.alto{max-height:64px}}
 
 /* tema escuro: segue o aparelho até a pessoa escolher no botão da navegação */
-:root{--texto2:#5b544d;--nav:rgba(248,242,228,.88);--logo:#FFFFFF}
+:root{--claro:#F8F2E4;--texto2:#5b544d;--nav:rgba(248,242,228,.88);--logo:#FFFFFF}
 html[data-tema="escuro"]{color-scheme:dark;--creme:#1A1714;--creme2:#2E2721;--branco:#24201C;--borda:#3A332C;--texto:#F1E8D4;--texto2:#C2B8AB;--cinza:#A39A8F;--mel-esc:#E2B56C;--escuro:#0F0D0B;--nav:rgba(26,23,20,.88);--logo:#FFFFFF}
 .nav{background:var(--nav)}
 .lead,.flutua span,.cards4 p,.passos p,.historia-texto p{color:var(--texto2)}
